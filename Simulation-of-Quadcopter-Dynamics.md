@@ -11,8 +11,12 @@ This project was written in python, for the visuals I used VTK and a custom quad
 It was a very successful project and I personally learned a lot and strengthened my knowledge in the fields I was already comfortable in.
 
 Demonstration videos click here:
+
 [Translation Choreography](https://www.youtube.com/watch?v=QTXAPO2lH0c)
+
 [Rotation Choreography ](https://www.youtube.com/watch?v=xgnlXg2j-Jc)
+
 [Windspeed Comparison](https://www.youtube.com/watch?v=qE-J-Uv64Xk)
+
 
 For the project report you can contact me.
