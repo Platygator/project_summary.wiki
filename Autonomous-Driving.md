@@ -12,6 +12,12 @@ This project was written in C++. I had previous knowledge with C++ but only on a
 
 Some example videos are found here:
 
+[Path following](https://www.youtube.com/watch?v=z5hkflZnpCA)
+
+[Car detection](https://www.youtube.com/watch?v=C6JvfYd1Ykc)
+
+[Car detection with Kalman filter](https://www.youtube.com/watch?v=pLId5WH1GxE)
+
 For a full project report please contact me.
 
 On a last remark, I'd like to mention that this course was meant to be carried out using actual hardware, but since it was taken during the Covid19 pandemic this was not possible. Instead we developed everything in a simulation environment. However, everything should run more or less the same in reality. This has also been tested. Our professor uploaded our software to the actual cars and had them run in the lab. After some fine-tuning of our PIDs the car drove quite good.
