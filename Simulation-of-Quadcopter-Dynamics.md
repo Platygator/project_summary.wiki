@@ -2,6 +2,8 @@
 
 Course: Simulation of Complex Systems
 
+[Back to main](Home)
+
 Simulation of Quadcopter dynamics. In this project my group and me tried to create a physics simulation of a quadcopter which would be able to move to different locations upon request. This includes simplified wind influence and payloads which may have an offset towards the centre of gravity.
 
 My part in this project was to create the visual representation. But since I have a background in aerospace engineering and control theory, I influenced all parts, from coordinate transformations, PID control, numerical calculation of moments of inertia based on a CAD model and more.
