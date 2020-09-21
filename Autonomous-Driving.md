@@ -1,5 +1,7 @@
 # Autonomous Driving
 
+[Back to main](Home)
+
 Course: Autonomous Robots
 
 This projects goal was to enable a small remote car to drive autonomously on a race track. It needs to stay on the track, hold a distance to other cars or let then pass if they are coming from the right. My part in this project was to detect other cars. I used a ML approach, but since the code was meant to run on a Raspberry Pi, our resources were very limited. Therefore, I chose a singe shot detector, namely YoloV3tiny. The detection worked very reliable, but to bridge frames where there was no detection and to make it more stable I additionally introduced a Kalman filter. I would have liked to switch to an object tracking approach after successful detection to further limit the use of resources, but there was no time left.
