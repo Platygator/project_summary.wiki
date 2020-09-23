@@ -21,4 +21,4 @@ Demonstration videos click here:
 [Windspeed Comparison](https://www.youtube.com/watch?v=qE-J-Uv64Xk)
 
 
-For the project report you can contact me.
+For a full project report please contact me.
