@@ -7,4 +7,4 @@
 
 [Autonomous Driving](Autonomous-Driving)
 
-[Reinforcement Learning for Robotic Manipulation](Reinforcement-Learning-for-Robotic-Manipulation)
+[Learning for Robotic Manipulation](Learning-for-Robotic-Manipulation)
