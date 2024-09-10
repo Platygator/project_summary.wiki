@@ -15,7 +15,7 @@
 
 [Project Work - Automated positioning of omnidirectional robotic platfrom](mecanum-wheel-robot)
 
-[Bachelor Thesis - Screen printed batteries on cloth](printed-batteries)
+[Bachelor Thesis - Screen printed batteries on cloth](screen-printed-batteries-on-cloth)
 
 
 # ETH
