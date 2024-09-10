@@ -13,7 +13,7 @@
 # RWTH
 
 
-[Project Work - Automated positioning of omnidirectional robotic platfrom](mecanum-wheel-robot)
+[Project Work - Automated positioning of omnidirectional robotic platform](automated-positioning-of-an-omnidirectional-robotic-platform)
 
 [Bachelor Thesis - Screen printed batteries on cloth](screen-printed-batteries-on-cloth)
 
