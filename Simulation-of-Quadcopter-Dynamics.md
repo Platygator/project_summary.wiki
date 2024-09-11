@@ -19,4 +19,7 @@ Demonstration videos click here:
 [Windspeed Comparison](https://www.youtube.com/watch?v=qE-J-Uv64Xk)
 
 
+<img width="1639" alt="quadcopter_operation_view" src="https://github.com/user-attachments/assets/e26f0d91-3f2d-40c8-b261-6a3cf94c9835">
+
+
 For a full project report please contact me.
