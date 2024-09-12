@@ -23,3 +23,6 @@
 [Master Thesis - Visual detection of unknown shaped objects](detection-of-unknown-shaped-objects)
 
 
+# Private project
+
+[Custom Quadcopter](custom-quadcopter)
