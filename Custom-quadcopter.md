@@ -1,3 +1,7 @@
+# Custom quadcopter
+
+[Back to main](Home)
+
 After working on our mecanum wheeled robot project I got interested with drones, as their means of control work quite analogous to the omnidirectional mecanum wheel robot.
 
 Therefore, I decided to build my own drone. At first I wanted to build it more from scratch using an Arduino as a flight controller, however, after a first two rotor mockup I ditched the idea again. Even with this rather simple control the computational power and critically clock speed of the Arduino was maxed out and I was not confident it could run the fast controls needed to stabilise my quadcopter. Therefore I opted for a dedicated flight control board.
