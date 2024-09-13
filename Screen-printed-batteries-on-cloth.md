@@ -15,6 +15,6 @@ I achieved to create batteries which could power simple 3mm LEDs. However, the c
 
 My prints where then tested using established methods for scratch resistance, conductivity and adhesion, but we where also very interested in the wear caused by repeated bending. As there was no standard test available I designed a test stand as a side project.
 
-The testing rig features 5 shafts of which one driven by a DC Motor. The program featured simple inputs using a potentiometer and buttons to set a defined number of revolutions. The revolutions where counted using a reed switch and a magnet inside the belt to account for slippage. 
+The testing rig features 5 shafts of which one driven by a DC Motor. The program featured simple inputs using a potentiometer and buttons to set a defined number of revolutions. The revolutions where counted using a reed switch and a magnet inside the belt to account for slippage. A small demonstration video can be found [here](https://youtu.be/aNSkEdpGT4k).
 
 ![Prüfstand](https://github.com/user-attachments/assets/6c999770-cd5e-4912-9a79-763397b091aa)
