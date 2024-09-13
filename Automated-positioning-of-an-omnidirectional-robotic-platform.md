@@ -15,3 +15,10 @@ The control algorithm used PIDs and was written in python.
 ![Mecanum Bot](https://github.com/user-attachments/assets/78b354f8-2f28-4191-a5e0-28c2b2305a5c)
 
 
+Unfortunately I don't seem to have a video of the autonomous movement, but only with a remote controlled test [here](https://youtu.be/HCNcL4JoyJY).
+
+Our remote control was a "custom" model:
+
+![remote_control](https://github.com/user-attachments/assets/c84ca18a-dabd-4f32-9911-23ffeeeef973)
+
+For a full report (in German) please contact me.
