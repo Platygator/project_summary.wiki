@@ -10,7 +10,7 @@ The position information of the robot was retrieved from a Nikon iGPS system wit
 
 The heart of the robot was a Raspberry Pi which provided the main computing power for the control algorithm. Additionally, it received the position information for the iGPS System wirelessly via TCPIP and communicated drive commands to an Arduino via serial. The Arduino would then drive the wheels accordingly.
 
-The control algorithm used PIDs and was written in python.
+The control algorithm was a standard PID control which was written in python.
 
 ![Mecanum Bot](https://github.com/user-attachments/assets/78b354f8-2f28-4191-a5e0-28c2b2305a5c)
 
