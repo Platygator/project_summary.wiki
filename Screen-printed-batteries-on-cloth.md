@@ -8,7 +8,7 @@ At the Institute for textile engineering a group was researching functional prin
 
 In my thesis I experimented with different chemical compositions for anode, cathode and electrolyte. Especially using different types of binders. Further I looked into different structures like every layer printed on top of each other of printing from both sides of the cloth.
 
-I achieved to create batteries which could power simple 3mm LEDs. However, the capacitance of those batteries was extremely limited and we could not foresee a reasonably use for batteries produced in this manner.
+I achieved to create batteries which could power simple 3mm LEDs. However, the capacitance of those batteries was extremely limited.
 
 <img width="979" alt="printed_batteries" src="https://github.com/user-attachments/assets/dd5ffb5f-3353-42b5-ba9e-dfd3588c6fe3">
 
