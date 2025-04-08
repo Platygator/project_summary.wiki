@@ -26,3 +26,7 @@
 # Private project
 
 [Custom Quadcopter](custom-quadcopter)
+
+[Woodworking Projects](woodworking)
+
+[3D print projects](3d-print)
