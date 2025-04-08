@@ -28,10 +28,13 @@
 [Custom Quadcopter](custom-quadcopter)
 
 [Tomato Roof](tomato-roof)
-[Blanket Airing Mechanism](blanket-air)
-[Jar Holding Mechanisms](jar-holder)
-[Siphoning Watering Can](watering-can)
-[Horse Balance Board](Horse-balance)
 
+[Blanket Airing Mechanism](blanket-air)
+
+[Jar Holding Mechanisms](jar-holder)
+
+[Siphoning Watering Can](watering-can)
+
+[Horse Balance Board](Horse-balance)
 
 [small 3D print projects](3d-print)
