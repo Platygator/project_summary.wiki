@@ -35,6 +35,4 @@
 
 [Siphoning Watering Can](watering-can)
 
-[Horse Balance Board](Horse-balance)
-
 [small 3D print projects](3d-print)
