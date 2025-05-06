@@ -22,6 +22,9 @@
 
 [Master Thesis - Visual detection of unknown shaped objects](detection-of-unknown-shaped-objects)
 
+# Media Link
+
+[3D printed assembly helper](assembly-helper-media-link)
 
 # Private project
 
