@@ -10,7 +10,7 @@ To improve this I designed and printed a part to help.
 
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/79acce81-7f24-4e06-a8dd-74810a3ac2f5" />
 
-On the side which goes into the pipe a Velcro band holds the cables in position. The outside is cone-shaped so that wires which might block the pipe are pushed to the side. On the photo you can also see a zip tie coming out of the top. This was added later, as depending on the height of the screen the end of the pipe would end up in a very poorly accessible spot and the zip tie helped to pull the print and cables out of the pipe. The zip tie can be pushed into the cone so that it doesn't get stuck when the pipe is pushed in.
+On the side which goes into the pipe a Velcro band holds the cables in position. The outside is cone-shaped so that wires which might block the pipe are pushed aside. On the photo you can also see a zip tie coming out of the top. This was added later, as depending on the height of the screen the end of the pipe would be in a very poorly accessible spot and the zip tie helped to pull the print and cables out of the pipe. The zip tie can be pushed into the cone so that it doesn't get stuck when the pipe is pushed into the main  body.
 
 In the left picture, we see the print connected to the cables, and on the right, after it was pushed into the pipe.
 
