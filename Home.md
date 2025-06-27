@@ -28,6 +28,8 @@
 
 # Private project
 
+[Solar powered fountain](Solar-power-fountain)
+
 [Custom Quadcopter](custom-quadcopter)
 
 [Tomato Roof](tomato-roof)
