@@ -35,7 +35,6 @@ So I created a spring loaded mechanisms to hold the jars by the lid while the li
 The nice part is that while cutting out the holes in the base plate I am creating the movable part which will press on the lid simultaneously.
 
 To prevent the springs from bulging I inserted nails without heads as guides. Last but not least I added a thin plate on top to hide the mechanism and hold everything in place.
-(The detail pictures of the mechanism are not very good and I am currently too lazy to take it off the drawer door to make new ones.)
 
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/9924d8e0-7b31-4bb0-99d8-276262d21e3e" />
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/7d79d43b-dde4-432b-9e19-e7d4924e06a4" />
