@@ -40,7 +40,4 @@ To prevent the springs from bulging I inserted nails without heads as guides. La
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/9924d8e0-7b31-4bb0-99d8-276262d21e3e" />
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/7d79d43b-dde4-432b-9e19-e7d4924e06a4" />
 
-The result turned out great. It is very satisfying to snap the jars in and out and they hold in place firmly. I had made sure this was the case by building a prototype where I could test the parameters which influence the gripping strength.
-
-
-This system will surely not replace classical magnet based systems, as they are easier to make and can be more densely packed, but for my specific case it was a great option. What I also preferred here is that I can up-cycle old mason jars. All you have to do is eating some desert :)
+The result turned out great. It is very satisfying to snap the jars in and out and they hold in place firmly. I initially build an adaptable prototype where I could tune the parameters which influence the gripping strength.
