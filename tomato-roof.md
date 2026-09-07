@@ -2,7 +2,7 @@
 
 [Back to main](Home)
 
-At work we got a delivery on a double pallet, but we couldn't make any further se of it. I therefore took the pallet home to up-cycle it into a table for my tomato plants with some storage possibility below. I cut the pallet in 3rds and joined it together. 
+At work we got a delivery on a double pallet, but we couldn't make any further use of it. I therefore took the pallet home to up-cycle it into a table for my tomato plants with some storage possibility below. I cut the pallet in 3rds and joined it together. 
 
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/0b49b487-be65-4c1f-8c66-733eb94e56f9" />
 
@@ -19,6 +19,6 @@ I am very happy with the end result. It has been out in the weather now for a wh
 
 As the construction is out in the rain all year round I had to make sure water can run off efficiently to prevent rotting. I therefore created some clearings where to glass was in contact with the wood. Even after a year these clearings look fresh, demonstrating that the design works.
 
-To prevent rott on the base I used slices of bottle cork as spacers, which also show little degradation.
+To prevent rott on the base I used slices of bottle cork as spacers, which also show only little degradation.
 
 
