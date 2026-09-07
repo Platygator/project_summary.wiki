@@ -2,7 +2,7 @@
 
 [Back to main](Home)
 
-At work we got a delivery on a double pallet, but we could make use of it. I therefore took the pallet home to up-cycle it into a table for my tomato plants with some storage possibility below. I cut the pallet in 3rds and joined it together. 
+At work we got a delivery on a double pallet, but we couldn't make any further se of it. I therefore took the pallet home to up-cycle it into a table for my tomato plants with some storage possibility below. I cut the pallet in 3rds and joined it together. 
 
 <img width="300" alt="tomato table" src="https://github.com/user-attachments/assets/0b49b487-be65-4c1f-8c66-733eb94e56f9" />
 
